@@ -1,0 +1,12 @@
+{
+  "name": "plataforma-control-acceso",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plataforma de control de acceso del laboratorio: identidades, motor de autorización RBAC/ReBAC/ABAC, IoT, red/ACL y auditoría",
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "plan": "node tests/run-tests.mjs --md",
+    "start": "python3 -m http.server 8080"
+  }
+}
